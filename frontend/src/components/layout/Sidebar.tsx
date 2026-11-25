@@ -1,8 +1,11 @@
 import { Search, LocateFixed, MapPin, Layers } from 'lucide-react'
 import { Input } from '../ui/Input/Input'
 import { Button } from '../ui/Button/Button'
+import { useWorkspace } from '../../hooks/useWorkspace'
 
 export function Sidebar() {
+  const { layers, toggleLayer } = useWorkspace()
+
   return (
     <div className="flex h-full flex-col">
       <section className="flex flex-col gap-4 border-b border-border p-4">
@@ -48,17 +51,32 @@ export function Sidebar() {
 
         <div className="mt-4 flex flex-col gap-3">
           <label className="flex items-center gap-2 text-sm text-content">
-            <input type="checkbox" defaultChecked className="size-4 accent-accent" />
+            <input
+              type="checkbox"
+              checked={layers.voronoi}
+              onChange={() => toggleLayer('voronoi')}
+              className="size-4 accent-accent"
+            />
             Voronoi territories
           </label>
 
           <label className="flex items-center gap-2 text-sm text-content">
-            <input type="checkbox" className="size-4 accent-accent" />
+            <input
+              type="checkbox"
+              checked={layers.delaunay}
+              onChange={() => toggleLayer('delaunay')}
+              className="size-4 accent-accent"
+            />
             Delaunay triangulation
           </label>
 
           <label className="flex items-center gap-2 text-sm text-content">
-            <input type="checkbox" className="size-4 accent-accent" />
+            <input
+              type="checkbox"
+              checked={layers.coverage}
+              onChange={() => toggleLayer('coverage')}
+              className="size-4 accent-accent"
+            />
             Coverage radius
           </label>
         </div>
