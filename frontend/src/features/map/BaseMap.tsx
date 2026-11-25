@@ -1,3 +1,4 @@
+import type { ReactNode } from 'react'
 import { MapContainer, TileLayer, ZoomControl } from 'react-leaflet'
 import type { LatLngTuple } from 'leaflet'
 import 'leaflet/dist/leaflet.css'
@@ -5,7 +6,11 @@ import 'leaflet/dist/leaflet.css'
 const BERLIN_CENTER: LatLngTuple = [52.52, 13.405]
 const DEFAULT_ZOOM = 12
 
-export function BaseMap() {
+interface BaseMapProps {
+  children?: ReactNode
+}
+
+export function BaseMap({ children }: BaseMapProps) {
   return (
     <MapContainer
       center={BERLIN_CENTER}
@@ -20,6 +25,8 @@ export function BaseMap() {
       />
 
       <ZoomControl position="bottomright" />
+
+      {children}
     </MapContainer>
   )
 }
