@@ -22,15 +22,9 @@ export function MapWorkspace() {
       </div>
 
       <div className="flex min-h-0 flex-1 flex-col items-center justify-center gap-3 p-6 text-center">
-        <Map
-          size={40}
-          className="text-accent"
-          aria-hidden="true"
-        />
+        <Map size={40} className="text-accent" aria-hidden="true" />
 
-        <h2 className="text-lg font-semibold text-primary">
-          Map workspace
-        </h2>
+        <h2 className="text-lg font-semibold text-primary">Map workspace</h2>
 
         <p className="max-w-xs text-sm text-muted">
           Explore branch locations and visualize service territories.

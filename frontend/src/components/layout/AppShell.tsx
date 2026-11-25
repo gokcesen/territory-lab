@@ -1,7 +1,8 @@
-import { type ReactNode } from 'react'
+import { useState, useRef, type ReactNode } from 'react'
 import * as Dialog from '@radix-ui/react-dialog'
 import { Menu, X } from 'lucide-react'
 import { IconButton } from '../ui/IconButton/IconButton'
+import { useMediaQuery } from '../../hooks/useMediaQuery'
 
 interface AppShellProps {
   header: ReactNode
@@ -10,8 +11,16 @@ interface AppShellProps {
 }
 
 export function AppShell({ header, sidebar, children }: AppShellProps) {
+  const [isSidebarOpen, setIsSidebarOpen] = useState(false)
+  const isDesktop = useMediaQuery('(min-width: 1024px)')
+  const mainRef = useRef<HTMLElement>(null)
+
+  if (isDesktop && isSidebarOpen) {
+    setIsSidebarOpen(false)
+  }
+
   return (
-    <Dialog.Root>
+    <Dialog.Root open={!isDesktop && isSidebarOpen} onOpenChange={setIsSidebarOpen}>
       <div className="flex h-dvh flex-col overflow-hidden bg-canvas">
         <header className="flex shrink-0 items-center gap-3 bg-primary px-4">
           <Dialog.Trigger asChild>
@@ -34,7 +43,11 @@ export function AppShell({ header, sidebar, children }: AppShellProps) {
             {sidebar}
           </aside>
 
-          <main className="relative min-h-0 min-w-0 flex-1 overflow-hidden">
+          <main
+            ref={mainRef}
+            tabIndex={-1}
+            className="relative min-h-0 min-w-0 flex-1 overflow-hidden"
+          >
             {children}
           </main>
         </div>
@@ -43,11 +56,17 @@ export function AppShell({ header, sidebar, children }: AppShellProps) {
       <Dialog.Portal>
         <Dialog.Overlay className="fixed inset-0 z-[1100] bg-black/40" />
 
-        <Dialog.Content className="fixed inset-y-0 left-0 z-[1200] flex w-80 max-w-[85vw] flex-col border-r border-border bg-surface">
+        <Dialog.Content
+          className="fixed inset-y-0 left-0 z-[1200] flex w-80 max-w-[85vw] flex-col border-r border-border bg-surface"
+          onCloseAutoFocus={(event) => {
+            if (window.matchMedia('(min-width: 1024px)').matches) {
+              event.preventDefault()
+              mainRef.current?.focus()
+            }
+          }}
+        >
           <div className="flex items-center justify-between border-b border-border p-4">
-            <Dialog.Title className="font-semibold text-primary">
-              Workspace
-            </Dialog.Title>
+            <Dialog.Title className="font-semibold text-primary">Workspace</Dialog.Title>
 
             <Dialog.Close asChild>
               <IconButton
