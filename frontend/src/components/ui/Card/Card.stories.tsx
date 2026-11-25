@@ -31,13 +31,9 @@ export const Metric: Story = {
       <div className="flex flex-col gap-1">
         <p className="text-sm text-muted">Nearest branch</p>
 
-        <p className="text-2xl font-semibold text-primary">
-          1.2 km
-        </p>
+        <p className="text-2xl font-semibold text-primary">1.2 km</p>
 
-        <p className="text-xs text-muted">
-          Distance from selected location
-        </p>
+        <p className="text-xs text-muted">Distance from selected location</p>
       </div>
     ),
   },
@@ -47,17 +43,11 @@ export const BranchDetails: Story = {
   args: {
     children: (
       <div className="flex flex-col gap-2">
-        <h3 className="text-sm font-semibold text-primary">
-          Zara — Alexanderplatz
-        </h3>
+        <h3 className="text-sm font-semibold text-primary">Zara — Alexanderplatz</h3>
 
-        <p className="text-xs text-muted">
-          Berlin, Germany
-        </p>
+        <p className="text-xs text-muted">Berlin, Germany</p>
 
-        <p className="text-sm font-medium text-accent">
-          1.2 km away
-        </p>
+        <p className="text-sm font-medium text-accent">1.2 km away</p>
       </div>
     ),
   },
