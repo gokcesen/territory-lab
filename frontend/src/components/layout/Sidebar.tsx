@@ -5,7 +5,11 @@ import { BrandSearch } from '../../features/branches/components/BrandSearch'
 import { BranchList } from '../../features/branches/components/BranchList'
 import { useBranches } from '../../features/branches/hooks/useBranches'
 
-export function Sidebar() {
+interface SidebarProps {
+  onBranchSelect?: () => void
+}
+
+export function Sidebar({ onBranchSelect }: SidebarProps) {
   const { layers, toggleLayer, selectedBrand } = useWorkspace()
 
   const { data: branches = [], isLoading, isError } = useBranches(selectedBrand)
@@ -43,7 +47,7 @@ export function Sidebar() {
           ) : isError ? (
             <p className="py-8 text-center text-sm text-danger">Unable to display branches.</p>
           ) : branches.length > 0 ? (
-            <BranchList branches={branches} />
+            <BranchList branches={branches} onBranchSelect={onBranchSelect} />
           ) : (
             <div className="flex flex-col items-center gap-3 px-4 py-12 text-center">
               <MapPin size={28} className="text-muted" aria-hidden="true" />

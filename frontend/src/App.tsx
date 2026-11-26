@@ -11,7 +11,10 @@ function App() {
   return (
     <QueryClientProvider client={queryClient}>
       <WorkspaceProvider>
-        <AppShell header={<Header />} sidebar={<Sidebar />}>
+        <AppShell
+          header={<Header />}
+          renderSidebar={(closeSidebar) => <Sidebar onBranchSelect={closeSidebar} />}
+        >
           <MapWorkspace />
         </AppShell>
       </WorkspaceProvider>

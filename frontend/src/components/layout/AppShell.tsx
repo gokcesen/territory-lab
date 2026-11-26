@@ -6,11 +6,11 @@ import { useMediaQuery } from '../../hooks/useMediaQuery'
 
 interface AppShellProps {
   header: ReactNode
-  sidebar: ReactNode
+  renderSidebar: (closeSidebar?: () => void) => ReactNode
   children: ReactNode
 }
 
-export function AppShell({ header, sidebar, children }: AppShellProps) {
+export function AppShell({ header, renderSidebar, children }: AppShellProps) {
   const [isSidebarOpen, setIsSidebarOpen] = useState(false)
   const isDesktop = useMediaQuery('(min-width: 1024px)')
   const mainRef = useRef<HTMLElement>(null)
@@ -40,7 +40,7 @@ export function AppShell({ header, sidebar, children }: AppShellProps) {
             aria-label="Workspace sidebar"
             className="hidden w-80 shrink-0 overflow-y-auto border-r border-border bg-surface lg:block xl:w-96"
           >
-            {sidebar}
+            {renderSidebar()}
           </aside>
 
           <main
@@ -82,7 +82,9 @@ export function AppShell({ header, sidebar, children }: AppShellProps) {
             Search for branches, select a location, and manage map layers.
           </Dialog.Description>
 
-          <div className="min-h-0 flex-1 overflow-y-auto">{sidebar}</div>
+          <div className="min-h-0 flex-1 overflow-y-auto">
+            {renderSidebar(() => setIsSidebarOpen(false))}
+          </div>
         </Dialog.Content>
       </Dialog.Portal>
     </Dialog.Root>
