@@ -11,25 +11,16 @@ export function MapFocus({ branches }: MapFocusProps) {
   const map = useMap()
   const { selectedBranchId } = useWorkspace()
 
-  const selectedBranch = branches.find(
-    (branch) => branch.id === selectedBranchId,
-  )
+  const selectedBranch = branches.find((branch) => branch.id === selectedBranchId)
 
   useEffect(() => {
     if (!selectedBranch) {
       return
     }
 
-    map.flyTo(
-      [
-        selectedBranch.location.latitude,
-        selectedBranch.location.longitude,
-      ],
-      16,
-      {
-        duration: 0.8,
-      },
-    )
+    map.flyTo([selectedBranch.location.latitude, selectedBranch.location.longitude], 16, {
+      duration: 0.8,
+    })
   }, [map, selectedBranch])
 
   return null

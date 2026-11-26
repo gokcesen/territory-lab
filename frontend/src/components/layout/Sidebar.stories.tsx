@@ -1,5 +1,7 @@
+import { useState } from 'react'
 import type { Meta, StoryObj } from '@storybook/react-vite'
 import { expect } from 'storybook/test'
+import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
 import { WorkspaceProvider } from '../../context/WorkspaceProvider'
 import { Sidebar } from './Sidebar'
 
@@ -10,13 +12,28 @@ const meta = {
     layout: 'fullscreen',
   },
   decorators: [
-    (Story) => (
-      <WorkspaceProvider>
-        <div className="h-dvh w-full max-w-96 bg-surface">
-          <Story />
-        </div>
-      </WorkspaceProvider>
-    ),
+    function WithProviders(Story) {
+      const [queryClient] = useState(
+        () =>
+          new QueryClient({
+            defaultOptions: {
+              queries: {
+                retry: false,
+              },
+            },
+          }),
+      )
+
+      return (
+        <QueryClientProvider client={queryClient}>
+          <WorkspaceProvider>
+            <div className="h-dvh w-full max-w-96 bg-surface">
+              <Story />
+            </div>
+          </WorkspaceProvider>
+        </QueryClientProvider>
+      )
+    },
   ],
 } satisfies Meta<typeof Sidebar>
 

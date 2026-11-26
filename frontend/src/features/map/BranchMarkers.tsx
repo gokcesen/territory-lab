@@ -1,35 +1,51 @@
-import { CircleMarker, Popup } from 'react-leaflet'
+import { divIcon } from 'leaflet'
+import { Marker, Popup } from 'react-leaflet'
 import type { Branch } from '../../types/branch'
+import { useWorkspace } from '../../hooks/useWorkspace'
+
+const defaultIcon = divIcon({
+  className: '',
+  html: '<div class="size-4 rounded-full border-2 border-white bg-accent"></div>',
+  iconSize: [16, 16],
+  iconAnchor: [8, 8],
+  popupAnchor: [0, -8],
+})
+
+const selectedIcon = divIcon({
+  className: '',
+  html: '<div class="size-4 rounded-full border-2 border-white bg-primary"></div>',
+  iconSize: [16, 16],
+  iconAnchor: [8, 8],
+  popupAnchor: [0, -8],
+})
 
 interface BranchMarkersProps {
   branches: Branch[]
 }
 
 export function BranchMarkers({ branches }: BranchMarkersProps) {
+  const { selectedBranchId, setSelectedBranchId } = useWorkspace()
+
   return (
     <>
       {branches.map((branch) => (
-        <CircleMarker
+        <Marker
           key={branch.id}
-          center={[branch.location.latitude, branch.location.longitude]}
-          radius={8}
-          pathOptions={{
-            color: '#ffffff',
-            fillColor: '#337f71',
-            fillOpacity: 1,
-            weight: 2,
+          position={[branch.location.latitude, branch.location.longitude]}
+          icon={selectedBranchId === branch.id ? selectedIcon : defaultIcon}
+          title={branch.name}
+          eventHandlers={{
+            click: () => setSelectedBranchId(branch.id),
           }}
         >
           <Popup>
-            <div className="flex flex-col gap-1">
-              <h3 className="text-sm font-semibold text-primary">{branch.name}</h3>
+            <strong>{branch.name}</strong>
 
-              {branch.category && <span className="text-xs text-muted">{branch.category}</span>}
+            {branch.category && <div>{branch.category}</div>}
 
-              {branch.address && <span className="text-xs text-content">{branch.address}</span>}
-            </div>
+            {branch.address && <div>{branch.address}</div>}
           </Popup>
-        </CircleMarker>
+        </Marker>
       ))}
     </>
   )

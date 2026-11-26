@@ -3,16 +3,12 @@ import berlinBranches from '../../../data/berlinBranches.json'
 
 const branches: Branch[] = berlinBranches
 
-export async function fetchLocalBranches(
-  brand: string,
-): Promise<Branch[]> {
+export async function fetchLocalBranches(brand: string): Promise<Branch[]> {
   const normalizedBrand = brand.trim().toLowerCase()
 
   if (!normalizedBrand) {
     return []
   }
 
-  return branches.filter(
-    (branch) => branch.brand.toLowerCase() === normalizedBrand,
-  )
+  return branches.filter((branch) => branch.brand.toLowerCase() === normalizedBrand)
 }

@@ -38,12 +38,7 @@ export function BrandSearch() {
         onChange={(event) => setBrandInput(event.target.value)}
       />
 
-      <Button
-        type="submit"
-        className="w-full"
-        disabled={!brandInput.trim()}
-        isLoading={isFetching}
-      >
+      <Button type="submit" className="w-full" disabled={!brandInput.trim()} isLoading={isFetching}>
         {isFetching ? 'Searching branches...' : 'Search branches'}
       </Button>
 

@@ -23,20 +23,12 @@ export function BranchList({ branches }: BranchListProps) {
                 : 'border-border bg-surface hover:bg-canvas'
             }`}
           >
-            <MapPin
-              size={18}
-              className="mt-0.5 shrink-0 text-accent"
-              aria-hidden="true"
-            />
+            <MapPin size={18} className="mt-0.5 shrink-0 text-accent" aria-hidden="true" />
 
             <div className="min-w-0">
-              <p className="text-sm font-medium text-primary">
-                {branch.name}
-              </p>
+              <p className="text-sm font-medium text-primary">{branch.name}</p>
 
-              <p className="mt-1 text-xs text-muted">
-                {branch.address ?? 'Address unavailable'}
-              </p>
+              <p className="mt-1 text-xs text-muted">{branch.address ?? 'Address unavailable'}</p>
             </div>
           </button>
         </li>

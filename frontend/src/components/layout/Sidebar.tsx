@@ -8,19 +8,13 @@ import { useBranches } from '../../features/branches/hooks/useBranches'
 export function Sidebar() {
   const { layers, toggleLayer, selectedBrand } = useWorkspace()
 
-  const {
-    data: branches = [],
-    isLoading,
-    isError,
-  } = useBranches(selectedBrand)
+  const { data: branches = [], isLoading, isError } = useBranches(selectedBrand)
 
   return (
     <div className="flex h-full flex-col">
       <section className="flex shrink-0 flex-col gap-4 border-b border-border p-4">
         <div>
-          <h2 className="text-base font-semibold text-primary">
-            Explore branches
-          </h2>
+          <h2 className="text-base font-semibold text-primary">Explore branches</h2>
 
           <p className="mt-1 text-xs leading-relaxed text-muted">
             Discover nearby locations and explore their service territories.
@@ -29,24 +23,16 @@ export function Sidebar() {
 
         <BrandSearch />
 
-        <Button
-          variant="secondary"
-          className="w-full"
-          leadingIcon={<LocateFixed size={16} />}
-        >
+        <Button variant="secondary" className="w-full" leadingIcon={<LocateFixed size={16} />}>
           Use my location
         </Button>
       </section>
 
       <section className="flex min-h-0 flex-1 flex-col p-4">
         <div className="mb-4 flex shrink-0 items-center justify-between">
-          <h2 className="text-sm font-semibold text-primary">
-            Nearby branches
-          </h2>
+          <h2 className="text-sm font-semibold text-primary">Nearby branches</h2>
 
-          <span className="text-xs text-muted">
-            {branches.length} branches
-          </span>
+          <span className="text-xs text-muted">{branches.length} branches</span>
         </div>
 
         <div className="min-h-0 flex-1 overflow-y-auto">
@@ -55,22 +41,14 @@ export function Sidebar() {
               Loading branches...
             </p>
           ) : isError ? (
-            <p className="py-8 text-center text-sm text-danger">
-              Unable to display branches.
-            </p>
+            <p className="py-8 text-center text-sm text-danger">Unable to display branches.</p>
           ) : branches.length > 0 ? (
             <BranchList branches={branches} />
           ) : (
             <div className="flex flex-col items-center gap-3 px-4 py-12 text-center">
-              <MapPin
-                size={28}
-                className="text-muted"
-                aria-hidden="true"
-              />
+              <MapPin size={28} className="text-muted" aria-hidden="true" />
 
-              <p className="text-sm font-medium text-content">
-                No branches to display
-              </p>
+              <p className="text-sm font-medium text-content">No branches to display</p>
 
               <p className="text-xs leading-relaxed text-muted">
                 {selectedBrand
@@ -84,15 +62,9 @@ export function Sidebar() {
 
       <section className="shrink-0 border-t border-border p-4">
         <div className="flex items-center gap-2">
-          <Layers
-            size={16}
-            className="text-muted"
-            aria-hidden="true"
-          />
+          <Layers size={16} className="text-muted" aria-hidden="true" />
 
-          <h2 className="text-sm font-semibold text-primary">
-            Map layers
-          </h2>
+          <h2 className="text-sm font-semibold text-primary">Map layers</h2>
         </div>
 
         <div className="mt-4 flex flex-col gap-3">
