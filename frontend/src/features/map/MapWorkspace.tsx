@@ -4,6 +4,7 @@ import { useBranches } from '../branches/hooks/useBranches'
 import { BaseMap } from './BaseMap'
 import { BranchMarkers } from './BranchMarkers'
 import { MapFocus } from './MapFocus'
+import { UserLocationMarker } from './UserLocationMarker'
 
 export function MapWorkspace() {
   const { selectedBrand } = useWorkspace()
@@ -13,6 +14,7 @@ export function MapWorkspace() {
     <div className="relative h-full w-full bg-accent-light">
       <BaseMap>
         <BranchMarkers branches={branches} />
+        <UserLocationMarker />
         <MapFocus branches={branches} />
       </BaseMap>
 

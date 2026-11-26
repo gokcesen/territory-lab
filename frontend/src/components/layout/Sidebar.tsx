@@ -1,6 +1,7 @@
 import { LocateFixed, MapPin, Layers } from 'lucide-react'
 import { Button } from '../ui/Button/Button'
 import { useWorkspace } from '../../hooks/useWorkspace'
+import { useGeolocation } from '../../hooks/useGeolocation'
 import { BrandSearch } from '../../features/branches/components/BrandSearch'
 import { BranchList } from '../../features/branches/components/BranchList'
 import { useBranches } from '../../features/branches/hooks/useBranches'
@@ -11,6 +12,7 @@ interface SidebarProps {
 
 export function Sidebar({ onBranchSelect }: SidebarProps) {
   const { layers, toggleLayer, selectedBrand } = useWorkspace()
+  const { requestLocation, isLocating, error } = useGeolocation()
 
   const { data: branches = [], isLoading, isError } = useBranches(selectedBrand)
 
@@ -27,9 +29,21 @@ export function Sidebar({ onBranchSelect }: SidebarProps) {
 
         <BrandSearch />
 
-        <Button variant="secondary" className="w-full" leadingIcon={<LocateFixed size={16} />}>
-          Use my location
+        <Button
+          variant="secondary"
+          className="w-full"
+          leadingIcon={<LocateFixed size={16} />}
+          onClick={requestLocation}
+          isLoading={isLocating}
+        >
+          {isLocating ? 'Finding your location...' : 'Use my location'}
         </Button>
+
+        {error && (
+          <p role="alert" className="text-xs text-danger">
+            {error}
+          </p>
+        )}
       </section>
 
       <section className="flex min-h-0 flex-1 flex-col p-4">
