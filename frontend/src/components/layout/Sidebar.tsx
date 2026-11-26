@@ -1,52 +1,98 @@
-import { Search, LocateFixed, MapPin, Layers } from 'lucide-react'
-import { Input } from '../ui/Input/Input'
+import { LocateFixed, MapPin, Layers } from 'lucide-react'
 import { Button } from '../ui/Button/Button'
 import { useWorkspace } from '../../hooks/useWorkspace'
+import { BrandSearch } from '../../features/branches/components/BrandSearch'
+import { BranchList } from '../../features/branches/components/BranchList'
+import { useBranches } from '../../features/branches/hooks/useBranches'
 
 export function Sidebar() {
-  const { layers, toggleLayer } = useWorkspace()
+  const { layers, toggleLayer, selectedBrand } = useWorkspace()
+
+  const {
+    data: branches = [],
+    isLoading,
+    isError,
+  } = useBranches(selectedBrand)
 
   return (
     <div className="flex h-full flex-col">
-      <section className="flex flex-col gap-4 border-b border-border p-4">
+      <section className="flex shrink-0 flex-col gap-4 border-b border-border p-4">
         <div>
-          <h2 className="text-base font-semibold text-primary">Explore branches</h2>
+          <h2 className="text-base font-semibold text-primary">
+            Explore branches
+          </h2>
 
           <p className="mt-1 text-xs leading-relaxed text-muted">
             Discover nearby locations and explore their service territories.
           </p>
         </div>
 
-        <Input
-          label="Brand"
-          placeholder="Search for a brand..."
-          leadingIcon={<Search size={16} />}
-        />
+        <BrandSearch />
 
-        <Button variant="secondary" className="w-full" leadingIcon={<LocateFixed size={16} />}>
+        <Button
+          variant="secondary"
+          className="w-full"
+          leadingIcon={<LocateFixed size={16} />}
+        >
           Use my location
         </Button>
       </section>
 
-      <section className="min-h-0 flex-1 p-4">
-        <h2 className="text-sm font-semibold text-primary">Nearby branches</h2>
+      <section className="flex min-h-0 flex-1 flex-col p-4">
+        <div className="mb-4 flex shrink-0 items-center justify-between">
+          <h2 className="text-sm font-semibold text-primary">
+            Nearby branches
+          </h2>
 
-        <div className="flex flex-col items-center gap-3 px-4 py-12 text-center">
-          <MapPin size={28} className="text-muted" aria-hidden="true" />
+          <span className="text-xs text-muted">
+            {branches.length} branches
+          </span>
+        </div>
 
-          <p className="text-sm font-medium text-content">No branches to display</p>
+        <div className="min-h-0 flex-1 overflow-y-auto">
+          {isLoading ? (
+            <p role="status" className="py-8 text-center text-sm text-muted">
+              Loading branches...
+            </p>
+          ) : isError ? (
+            <p className="py-8 text-center text-sm text-danger">
+              Unable to display branches.
+            </p>
+          ) : branches.length > 0 ? (
+            <BranchList branches={branches} />
+          ) : (
+            <div className="flex flex-col items-center gap-3 px-4 py-12 text-center">
+              <MapPin
+                size={28}
+                className="text-muted"
+                aria-hidden="true"
+              />
 
-          <p className="text-xs leading-relaxed text-muted">
-            Search for a brand to discover nearby locations.
-          </p>
+              <p className="text-sm font-medium text-content">
+                No branches to display
+              </p>
+
+              <p className="text-xs leading-relaxed text-muted">
+                {selectedBrand
+                  ? `No branches found for ${selectedBrand}.`
+                  : 'Search for a brand to discover nearby locations.'}
+              </p>
+            </div>
+          )}
         </div>
       </section>
 
-      <section className="border-t border-border p-4">
+      <section className="shrink-0 border-t border-border p-4">
         <div className="flex items-center gap-2">
-          <Layers size={16} className="text-muted" aria-hidden="true" />
+          <Layers
+            size={16}
+            className="text-muted"
+            aria-hidden="true"
+          />
 
-          <h2 className="text-sm font-semibold text-primary">Map layers</h2>
+          <h2 className="text-sm font-semibold text-primary">
+            Map layers
+          </h2>
         </div>
 
         <div className="mt-4 flex flex-col gap-3">

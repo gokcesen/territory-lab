@@ -3,6 +3,9 @@
 .env.*
 !.env.example
 
+# Raw geospatial data
+scripts/data/
+
 # Python
 __pycache__/
 *.py[cod]

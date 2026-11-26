@@ -1,0 +1,2014 @@
+[
+  {
+    "id": "node-1142406753",
+    "name": "Espresso House",
+    "brand": "Espresso House",
+    "category": "cafe",
+    "location": {
+      "latitude": 52.5336525,
+      "longitude": 13.1983836
+    }
+  },
+  {
+    "id": "node-1794131335",
+    "name": "Espresso House",
+    "brand": "Espresso House",
+    "category": "cafe",
+    "location": {
+      "latitude": 52.5196945,
+      "longitude": 13.4036191
+    }
+  },
+  {
+    "id": "node-275564580",
+    "name": "Espresso House",
+    "brand": "Espresso House",
+    "category": "cafe",
+    "location": {
+      "latitude": 52.525912,
+      "longitude": 13.3869997
+    },
+    "address": "Friedrichstraße 125 10117 Berlin"
+  },
+  {
+    "id": "node-3037805653",
+    "name": "Espresso House",
+    "brand": "Espresso House",
+    "category": "cafe",
+    "location": {
+      "latitude": 52.5106062,
+      "longitude": 13.322831
+    },
+    "address": "Knesebeckstraße 2 10623 Berlin"
+  },
+  {
+    "id": "node-319181468",
+    "name": "Espresso House",
+    "brand": "Espresso House",
+    "category": "cafe",
+    "location": {
+      "latitude": 52.5498572,
+      "longitude": 13.4132889
+    },
+    "address": "Schönhauser Allee 116 10439 Berlin"
+  },
+  {
+    "id": "node-3661696179",
+    "name": "Espresso House",
+    "brand": "Espresso House",
+    "category": "cafe",
+    "location": {
+      "latitude": 52.5031163,
+      "longitude": 13.3908407
+    },
+    "address": "Friedrichstraße 230 10969 Berlin"
+  },
+  {
+    "id": "node-462667753",
+    "name": "Espresso House",
+    "brand": "Espresso House",
+    "category": "cafe",
+    "location": {
+      "latitude": 52.4571248,
+      "longitude": 13.3219704
+    },
+    "address": "Albrechtstraße 131 12165 Berlin"
+  },
+  {
+    "id": "node-75645699",
+    "name": "Espresso House",
+    "brand": "Espresso House",
+    "category": "cafe",
+    "location": {
+      "latitude": 52.5105871,
+      "longitude": 13.3764297
+    },
+    "address": "Potsdamer Platz 5 10785 Berlin"
+  },
+  {
+    "id": "node-84644791",
+    "name": "Espresso House",
+    "brand": "Espresso House",
+    "category": "cafe",
+    "location": {
+      "latitude": 52.5082693,
+      "longitude": 13.3770044
+    },
+    "address": "Potsdamer Platz 10 10785 Berlin"
+  },
+  {
+    "id": "node-863057757",
+    "name": "Espresso House",
+    "brand": "Espresso House",
+    "category": "cafe",
+    "location": {
+      "latitude": 52.5208397,
+      "longitude": 13.4101065
+    },
+    "address": "Panoramastraße 1A 10178"
+  },
+  {
+    "id": "node-87036259",
+    "name": "Espresso House",
+    "brand": "Espresso House",
+    "category": "cafe",
+    "location": {
+      "latitude": 52.5307598,
+      "longitude": 13.3831456
+    },
+    "address": "Invalidenstraße 35 10115 Berlin"
+  },
+  {
+    "id": "node-9083998942",
+    "name": "Espresso House",
+    "brand": "Espresso House",
+    "category": "cafe",
+    "location": {
+      "latitude": 52.5330313,
+      "longitude": 13.3876194
+    },
+    "address": "Gartenstraße 85 10115 Berlin"
+  },
+  {
+    "id": "way-381418872",
+    "name": "Espresso House",
+    "brand": "Espresso House",
+    "category": "cafe",
+    "location": {
+      "latitude": 52.5098623,
+      "longitude": 13.43412975
+    }
+  },
+  {
+    "id": "node-12923554401",
+    "name": "IKEA Bistro",
+    "brand": "IKEA",
+    "category": "fast_food",
+    "location": {
+      "latitude": 52.4695641,
+      "longitude": 13.3671468
+    },
+    "address": "Sachsendamm 47 10829 Berlin"
+  },
+  {
+    "id": "node-3411231692",
+    "name": "IKEA Restaurant",
+    "brand": "IKEA",
+    "category": "fast_food",
+    "location": {
+      "latitude": 52.4697435,
+      "longitude": 13.3670714
+    },
+    "address": "Sachsendamm 47 10829 Berlin"
+  },
+  {
+    "id": "node-454216856",
+    "name": "IKEA Planning Studio",
+    "brand": "IKEA",
+    "category": "furniture",
+    "location": {
+      "latitude": 52.5698979,
+      "longitude": 13.4071613
+    },
+    "address": "Breite Straße 33 13187 Berlin"
+  },
+  {
+    "id": "node-6781044505",
+    "name": "IKEA Restaurant",
+    "brand": "IKEA",
+    "category": "fast_food",
+    "location": {
+      "latitude": 52.534019,
+      "longitude": 13.5136648
+    },
+    "address": "Landsberger Allee 364 10365 Berlin"
+  },
+  {
+    "id": "node-9548281677",
+    "name": "IKEA Planning Studio",
+    "brand": "IKEA",
+    "category": "furniture",
+    "location": {
+      "latitude": 52.4587131,
+      "longitude": 13.322791
+    },
+    "address": "Schloßstraße 97 12163 Berlin"
+  },
+  {
+    "id": "way-1556420080",
+    "name": "IKEA Planning Studio",
+    "brand": "IKEA",
+    "category": "furniture",
+    "location": {
+      "latitude": 52.58416375,
+      "longitude": 13.286432699999999
+    },
+    "address": "Am Borsigturm 2 13507 Berlin"
+  },
+  {
+    "id": "way-23490165",
+    "name": "IKEA",
+    "brand": "IKEA",
+    "category": "furniture",
+    "location": {
+      "latitude": 52.469635600000004,
+      "longitude": 13.36639665
+    },
+    "address": "Sachsendamm 47 10829 Berlin"
+  },
+  {
+    "id": "way-23492513",
+    "name": "IKEA",
+    "brand": "IKEA",
+    "category": "furniture",
+    "location": {
+      "latitude": 52.528113649999995,
+      "longitude": 13.21452875
+    },
+    "address": "Gewerbehof 10 13597 Berlin"
+  },
+  {
+    "id": "way-89793912",
+    "name": "IKEA",
+    "brand": "IKEA",
+    "category": "furniture",
+    "location": {
+      "latitude": 52.53402215,
+      "longitude": 13.51449045
+    },
+    "address": "Landsberger Allee 364 10365 Berlin"
+  },
+  {
+    "id": "node-106982123",
+    "name": "McDonald's",
+    "brand": "McDonald's",
+    "category": "fast_food",
+    "location": {
+      "latitude": 52.5099118,
+      "longitude": 13.53153
+    },
+    "address": "Alt-Friedrichsfelde 61 10315 Berlin"
+  },
+  {
+    "id": "node-13206866074",
+    "name": "McDonald's",
+    "brand": "McDonald's",
+    "category": "fast_food",
+    "location": {
+      "latitude": 52.5058431,
+      "longitude": 13.4451291
+    }
+  },
+  {
+    "id": "node-14106943747",
+    "name": "McDonald's",
+    "brand": "McDonald's",
+    "category": "fast_food",
+    "location": {
+      "latitude": 52.5440798,
+      "longitude": 13.544501
+    }
+  },
+  {
+    "id": "node-2532898414",
+    "name": "McDonald's",
+    "brand": "McDonald's",
+    "category": "fast_food",
+    "location": {
+      "latitude": 52.5065536,
+      "longitude": 13.3062463
+    },
+    "address": "Kantstraße 111a 10627 Berlin"
+  },
+  {
+    "id": "node-260753892",
+    "name": "McDonald's",
+    "brand": "McDonald's",
+    "category": "fast_food",
+    "location": {
+      "latitude": 52.4695529,
+      "longitude": 13.3711438
+    },
+    "address": "Alboinstraße 4 12103 Berlin"
+  },
+  {
+    "id": "node-2613801952",
+    "name": "McDonald's",
+    "brand": "McDonald's",
+    "category": "fast_food",
+    "location": {
+      "latitude": 52.5609284,
+      "longitude": 13.4288835
+    },
+    "address": "Prenzlauer Promenade 45 13089 Berlin"
+  },
+  {
+    "id": "node-3056477844",
+    "name": "McDonald's",
+    "brand": "McDonald's",
+    "category": "fast_food",
+    "location": {
+      "latitude": 52.5068175,
+      "longitude": 13.3324387
+    },
+    "address": "Hardenbergplatz 13 10623 Berlin"
+  },
+  {
+    "id": "node-3097509454",
+    "name": "McDonald's",
+    "brand": "McDonald's",
+    "category": "fast_food",
+    "location": {
+      "latitude": 52.51004,
+      "longitude": 13.3798327
+    },
+    "address": "Leipziger Platz 12 10117 Berlin"
+  },
+  {
+    "id": "node-3167656606",
+    "name": "McDonald's",
+    "brand": "McDonald's",
+    "category": "fast_food",
+    "location": {
+      "latitude": 52.4866744,
+      "longitude": 13.4248777
+    },
+    "address": "Hermannplatz 2-3 10967 Berlin"
+  },
+  {
+    "id": "node-350499772",
+    "name": "McDonald's",
+    "brand": "McDonald's",
+    "category": "fast_food",
+    "location": {
+      "latitude": 52.5006682,
+      "longitude": 13.436245
+    },
+    "address": "Wrangelstraße 35 10997 Berlin"
+  },
+  {
+    "id": "node-3772689495",
+    "name": "McDonald's",
+    "brand": "McDonald's",
+    "category": "fast_food",
+    "location": {
+      "latitude": 52.5491897,
+      "longitude": 13.5982371
+    },
+    "address": "Landsberger Chaussee 17"
+  },
+  {
+    "id": "node-390470723",
+    "name": "McDonald's",
+    "brand": "McDonald's",
+    "category": "fast_food",
+    "location": {
+      "latitude": 52.537582,
+      "longitude": 13.2191283
+    },
+    "address": "Am Juliusturm 42-46 13599 Berlin"
+  },
+  {
+    "id": "node-445842531",
+    "name": "McDonald's",
+    "brand": "McDonald's",
+    "category": "fast_food",
+    "location": {
+      "latitude": 52.5045012,
+      "longitude": 13.3369649
+    },
+    "address": "Tauentzienstraße 9-12 10789 Berlin"
+  },
+  {
+    "id": "node-5248627027",
+    "name": "McDonald's",
+    "brand": "McDonald's",
+    "category": "fast_food",
+    "location": {
+      "latitude": 52.5573306,
+      "longitude": 13.3733658
+    },
+    "address": "Osloer Straße 1 13359 Berlin"
+  },
+  {
+    "id": "node-5586524802",
+    "name": "McDonald's",
+    "brand": "McDonald's",
+    "category": "fast_food",
+    "location": {
+      "latitude": 52.5073218,
+      "longitude": 13.3902172
+    },
+    "address": "Friedrichstraße 207 10969 Berlin"
+  },
+  {
+    "id": "node-578429141",
+    "name": "McDonald's",
+    "brand": "McDonald's",
+    "category": "fast_food",
+    "location": {
+      "latitude": 52.5183074,
+      "longitude": 13.4158213
+    },
+    "address": "Grunerstraße 20 10179 Berlin"
+  },
+  {
+    "id": "node-615607317",
+    "name": "McDonald's",
+    "brand": "McDonald's",
+    "category": "fast_food",
+    "location": {
+      "latitude": 52.4822967,
+      "longitude": 13.4319196
+    }
+  },
+  {
+    "id": "node-674108692",
+    "name": "McDonald's",
+    "brand": "McDonald's",
+    "category": "fast_food",
+    "location": {
+      "latitude": 52.5335417,
+      "longitude": 13.1982903
+    }
+  },
+  {
+    "id": "node-812225735",
+    "name": "McDonald's",
+    "brand": "McDonald's",
+    "category": "fast_food",
+    "location": {
+      "latitude": 52.4639805,
+      "longitude": 13.3271869
+    },
+    "address": "Schloßstraße 4-5 12163 Berlin"
+  },
+  {
+    "id": "way-1197817696",
+    "name": "McDonald's",
+    "brand": "McDonald's",
+    "category": "fast_food",
+    "location": {
+      "latitude": 52.437436250000005,
+      "longitude": 13.379582450000001
+    },
+    "address": "Großbeerenstraße 22 12107 Berlin"
+  },
+  {
+    "id": "way-1555241272",
+    "name": "McDonald's",
+    "brand": "McDonald's",
+    "category": "fast_food",
+    "location": {
+      "latitude": 52.58400955,
+      "longitude": 13.28708545
+    },
+    "address": "Am Borsigturm 2 13507 Berlin"
+  },
+  {
+    "id": "way-175357589",
+    "name": "McDonald's",
+    "brand": "McDonald's",
+    "category": "fast_food",
+    "location": {
+      "latitude": 52.43192895,
+      "longitude": 13.54705765
+    },
+    "address": "Adlergestell 289A 12489 Berlin"
+  },
+  {
+    "id": "way-219903163",
+    "name": "McDonald's",
+    "brand": "McDonald's",
+    "category": "fast_food",
+    "location": {
+      "latitude": 52.4362018,
+      "longitude": 13.46483115
+    }
+  },
+  {
+    "id": "way-23578968",
+    "name": "McDonald's",
+    "brand": "McDonald's",
+    "category": "fast_food",
+    "location": {
+      "latitude": 52.47080795,
+      "longitude": 13.46119375
+    },
+    "address": "Sonnenallee 254 12057 Berlin"
+  },
+  {
+    "id": "way-25767079",
+    "name": "McDonald's",
+    "brand": "McDonald's",
+    "category": "fast_food",
+    "location": {
+      "latitude": 52.547066799999996,
+      "longitude": 13.46838645
+    }
+  },
+  {
+    "id": "way-27481233",
+    "name": "McDonald's",
+    "brand": "McDonald's",
+    "category": "fast_food",
+    "location": {
+      "latitude": 52.419812050000004,
+      "longitude": 13.313166299999999
+    },
+    "address": "Osdorfer Straße 125A 12207 Berlin"
+  },
+  {
+    "id": "way-27482319",
+    "name": "McDonald's",
+    "brand": "McDonald's",
+    "category": "fast_food",
+    "location": {
+      "latitude": 52.5605455,
+      "longitude": 13.363574
+    },
+    "address": "Markstraße 16 13409 Berlin"
+  },
+  {
+    "id": "way-30804198",
+    "name": "McDonald's",
+    "brand": "McDonald's",
+    "category": "fast_food",
+    "location": {
+      "latitude": 52.5611983,
+      "longitude": 13.3231516
+    },
+    "address": "Kurt-Schumacher-Damm 38 13405 Berlin"
+  },
+  {
+    "id": "way-313438310",
+    "name": "McDonald's",
+    "brand": "McDonald's",
+    "category": "fast_food",
+    "location": {
+      "latitude": 52.50387235,
+      "longitude": 13.46958315
+    },
+    "address": "Sonntagstraße 37 10245 Berlin"
+  },
+  {
+    "id": "way-335706233",
+    "name": "McDonald's",
+    "brand": "McDonald's",
+    "category": "fast_food",
+    "location": {
+      "latitude": 52.5203334,
+      "longitude": 13.3863114
+    },
+    "address": "Friedrichstraße 142 10117 Berlin"
+  },
+  {
+    "id": "way-381240737",
+    "name": "McDonald's",
+    "brand": "McDonald's",
+    "category": "fast_food",
+    "location": {
+      "latitude": 52.4747651,
+      "longitude": 13.36626355
+    },
+    "address": "General-Pape-Straße 1 12101 Berlin"
+  },
+  {
+    "id": "way-381418957",
+    "name": "McDonald's",
+    "brand": "McDonald's",
+    "category": "fast_food",
+    "location": {
+      "latitude": 52.509446600000004,
+      "longitude": 13.43511075
+    }
+  },
+  {
+    "id": "way-392601340",
+    "name": "McDonald's",
+    "brand": "McDonald's",
+    "category": "fast_food",
+    "location": {
+      "latitude": 52.54890825,
+      "longitude": 13.388905600000001
+    },
+    "address": "Hanne-Sobek-Platz 1"
+  },
+  {
+    "id": "way-406983404",
+    "name": "McDonald's",
+    "brand": "McDonald's",
+    "category": "fast_food",
+    "location": {
+      "latitude": 52.52565475,
+      "longitude": 13.36841295
+    },
+    "address": "Europaplatz 1 10557 Berlin"
+  },
+  {
+    "id": "way-42714143",
+    "name": "McDonald's",
+    "brand": "McDonald's",
+    "category": "fast_food",
+    "location": {
+      "latitude": 52.5287027,
+      "longitude": 13.1239345
+    },
+    "address": "Heerstraße 666 13591 Berlin"
+  },
+  {
+    "id": "way-44028017",
+    "name": "McDonald's",
+    "brand": "McDonald's",
+    "category": "fast_food",
+    "location": {
+      "latitude": 52.4773219,
+      "longitude": 13.30782975
+    },
+    "address": "Mecklenburgische Straße 65-68 14197 Berlin"
+  },
+  {
+    "id": "way-48797679",
+    "name": "McDonald's",
+    "brand": "McDonald's",
+    "category": "fast_food",
+    "location": {
+      "latitude": 52.55282885,
+      "longitude": 13.543678499999999
+    },
+    "address": "Bitterfelder Straße 9"
+  },
+  {
+    "id": "way-52713984",
+    "name": "McDonald's",
+    "brand": "McDonald's",
+    "category": "fast_food",
+    "location": {
+      "latitude": 52.6355321,
+      "longitude": 13.30777565
+    },
+    "address": "Nohlstraße 31-32 16548 Glienicke/Nordbahn"
+  },
+  {
+    "id": "way-65070817",
+    "name": "McDonald's",
+    "brand": "McDonald's",
+    "category": "fast_food",
+    "location": {
+      "latitude": 52.50442265,
+      "longitude": 13.623468200000001
+    },
+    "address": "Alt-Mahlsdorf 59 12623 Berlin"
+  },
+  {
+    "id": "way-76091929",
+    "name": "McDonald's",
+    "brand": "McDonald's",
+    "category": "fast_food",
+    "location": {
+      "latitude": 52.4480808,
+      "longitude": 13.59295045
+    },
+    "address": "Wendenschlossstraße 2"
+  },
+  {
+    "id": "way-90131937",
+    "name": "McDonald's",
+    "brand": "McDonald's",
+    "category": "fast_food",
+    "location": {
+      "latitude": 52.45901495,
+      "longitude": 13.2735357
+    },
+    "address": "Clayallee 121 14195 Berlin"
+  },
+  {
+    "id": "way-94619347",
+    "name": "McDonald's",
+    "brand": "McDonald's",
+    "category": "fast_food",
+    "location": {
+      "latitude": 52.526973600000005,
+      "longitude": 13.23336895
+    },
+    "address": "Charlottenburger Chaussee 49 13597 Berlin"
+  },
+  {
+    "id": "node-10800211947",
+    "name": "Starbucks",
+    "brand": "Starbucks",
+    "category": "cafe",
+    "location": {
+      "latitude": 52.5208209,
+      "longitude": 13.4142012
+    }
+  },
+  {
+    "id": "node-11264494273",
+    "name": "Starbucks",
+    "brand": "Starbucks",
+    "category": "cafe",
+    "location": {
+      "latitude": 52.5496387,
+      "longitude": 13.4142481
+    },
+    "address": "Schönhauser Allee 75 10439 Berlin"
+  },
+  {
+    "id": "node-11717339483",
+    "name": "Starbucks",
+    "brand": "Starbucks",
+    "category": "cafe",
+    "location": {
+      "latitude": 52.5250223,
+      "longitude": 13.3877971
+    }
+  },
+  {
+    "id": "node-12290061476",
+    "name": "Starbucks",
+    "brand": "Starbucks",
+    "category": "coffee",
+    "location": {
+      "latitude": 52.4573267,
+      "longitude": 13.3217156
+    },
+    "address": "Albrechtstraße 132 12165 Berlin"
+  },
+  {
+    "id": "node-12601250398",
+    "name": "Starbucks",
+    "brand": "Starbucks",
+    "category": "cafe",
+    "location": {
+      "latitude": 52.5036693,
+      "longitude": 13.3386501
+    }
+  },
+  {
+    "id": "node-3455614578",
+    "name": "Starbucks",
+    "brand": "Starbucks",
+    "category": "cafe",
+    "location": {
+      "latitude": 52.5009885,
+      "longitude": 13.3127798
+    },
+    "address": "Kurfürstendamm 61 10707 Berlin"
+  },
+  {
+    "id": "node-3987051075",
+    "name": "Starbucks",
+    "brand": "Starbucks",
+    "category": "cafe",
+    "location": {
+      "latitude": 52.5195867,
+      "longitude": 13.4152257
+    }
+  },
+  {
+    "id": "node-4388936224",
+    "name": "Starbucks",
+    "brand": "Starbucks",
+    "category": "cafe",
+    "location": {
+      "latitude": 52.5212498,
+      "longitude": 13.4115986
+    }
+  },
+  {
+    "id": "node-6588859242",
+    "name": "Starbucks",
+    "brand": "Starbucks",
+    "category": "cafe",
+    "location": {
+      "latitude": 52.5057007,
+      "longitude": 13.3316262
+    },
+    "address": "Joachimsthaler Straße 1-4 10623 Berlin"
+  },
+  {
+    "id": "node-66917199",
+    "name": "Starbucks",
+    "brand": "Starbucks",
+    "category": "cafe",
+    "location": {
+      "latitude": 52.5194029,
+      "longitude": 13.3887381
+    }
+  },
+  {
+    "id": "node-66917229",
+    "name": "Starbucks",
+    "brand": "Starbucks",
+    "category": "cafe",
+    "location": {
+      "latitude": 52.5167295,
+      "longitude": 13.3797732
+    },
+    "address": "Pariser Platz 4A 10117 Berlin"
+  },
+  {
+    "id": "node-87040343",
+    "name": "Starbucks",
+    "brand": "Starbucks",
+    "category": "cafe",
+    "location": {
+      "latitude": 52.5110724,
+      "longitude": 13.3900182
+    },
+    "address": "Friedrichstraße 61 10117 Berlin"
+  },
+  {
+    "id": "node-9507916333",
+    "name": "Starbucks",
+    "brand": "Starbucks",
+    "category": "cafe",
+    "location": {
+      "latitude": 52.5031701,
+      "longitude": 13.3296065
+    }
+  },
+  {
+    "id": "node-975312193",
+    "name": "Starbucks",
+    "brand": "Starbucks",
+    "category": "cafe",
+    "location": {
+      "latitude": 52.5231934,
+      "longitude": 13.4020866
+    },
+    "address": "Neue Promenade 3 10178 Berlin"
+  },
+  {
+    "id": "way-1047617421",
+    "name": "Starbucks",
+    "brand": "Starbucks",
+    "category": "cafe",
+    "location": {
+      "latitude": 52.5070481,
+      "longitude": 13.332553749999999
+    }
+  },
+  {
+    "id": "way-429271492",
+    "name": "Starbucks",
+    "brand": "Starbucks",
+    "category": "cafe",
+    "location": {
+      "latitude": 52.524659650000004,
+      "longitude": 13.3701698
+    }
+  },
+  {
+    "id": "way-740025150",
+    "name": "Starbucks",
+    "brand": "Starbucks",
+    "category": "cafe",
+    "location": {
+      "latitude": 52.50582235,
+      "longitude": 13.445281
+    }
+  },
+  {
+    "id": "node-3097509455",
+    "name": "Zara",
+    "brand": "Zara",
+    "category": "clothes",
+    "location": {
+      "latitude": 52.5103124,
+      "longitude": 13.3812929
+    },
+    "address": "Leipziger Straße 12 10117 Berlin"
+  },
+  {
+    "id": "node-3987051059",
+    "name": "Zara",
+    "brand": "Zara",
+    "category": "clothes",
+    "location": {
+      "latitude": 52.5184084,
+      "longitude": 13.4161945
+    }
+  },
+  {
+    "id": "node-822216826",
+    "name": "Zara",
+    "brand": "Zara",
+    "category": "clothes",
+    "location": {
+      "latitude": 52.5032145,
+      "longitude": 13.3398172
+    },
+    "address": "Tauentzienstraße 7 10789 Berlin"
+  },
+  {
+    "id": "way-1555241295",
+    "name": "Zara",
+    "brand": "Zara",
+    "category": "clothes",
+    "location": {
+      "latitude": 52.58517875,
+      "longitude": 13.28607635
+    },
+    "address": "Am Borsigturm 2 13507 Berlin"
+  },
+  {
+    "id": "node-10046858847",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.4341334,
+      "longitude": 13.3774799
+    },
+    "address": "Großbeerenstraße 64 12107 Berlin"
+  },
+  {
+    "id": "node-10589206205",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5036108,
+      "longitude": 13.3317322
+    },
+    "address": "Kurfürstendamm 227 10719 Berlin"
+  },
+  {
+    "id": "node-1080863817",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.4335517,
+      "longitude": 13.2600047
+    },
+    "address": "Teltower Damm 15 14169 Berlin"
+  },
+  {
+    "id": "node-11077563956",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5301311,
+      "longitude": 13.4109881
+    },
+    "address": "Schönhauser Allee 9 10119 Berlin"
+  },
+  {
+    "id": "node-11101659117",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.4157338,
+      "longitude": 13.4956451
+    },
+    "address": "Neuköllner Straße 344 12355"
+  },
+  {
+    "id": "node-1119518613",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5059731,
+      "longitude": 13.3066506
+    }
+  },
+  {
+    "id": "node-1158165818",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5222581,
+      "longitude": 13.4031763
+    },
+    "address": "Henriette-Herz-Platz 4 10178 Berlin"
+  },
+  {
+    "id": "node-1187944219",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5084723,
+      "longitude": 13.4503462
+    },
+    "address": "Warschauer Straße 32 10243 Berlin"
+  },
+  {
+    "id": "node-1188954665",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5025582,
+      "longitude": 13.3240559
+    },
+    "address": "Kurfürstendamm 10719 Berlin"
+  },
+  {
+    "id": "node-12170890851",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.4554129,
+      "longitude": 13.3852735
+    }
+  },
+  {
+    "id": "node-1241095945",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.4860383,
+      "longitude": 13.4214956
+    }
+  },
+  {
+    "id": "node-12512230733",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5020045,
+      "longitude": 13.4703498
+    },
+    "address": "Rummelsburger Seeblick 1 10317 Berlin"
+  },
+  {
+    "id": "node-12754863162",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5352853,
+      "longitude": 13.4223961
+    },
+    "address": "Marienburger Straße 1"
+  },
+  {
+    "id": "node-12776974607",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5009995,
+      "longitude": 13.4357012
+    }
+  },
+  {
+    "id": "node-12888385171",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.4257097,
+      "longitude": 13.5271279
+    }
+  },
+  {
+    "id": "node-13347285735",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.4280635,
+      "longitude": 13.3282842
+    },
+    "address": "Ferdinandstraße 34 12209 Berlin"
+  },
+  {
+    "id": "node-1349696699",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.520494,
+      "longitude": 13.3884483
+    },
+    "address": "Friedrichstraße 100 10117 Berlin"
+  },
+  {
+    "id": "node-13584957443",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.388143,
+      "longitude": 13.3977562
+    },
+    "address": "Steinstraße 37 12307 Berlin"
+  },
+  {
+    "id": "node-13894315001",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5252534,
+      "longitude": 13.4447232
+    },
+    "address": "Landsberger Allee 56 10249"
+  },
+  {
+    "id": "node-14353941438",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5492242,
+      "longitude": 13.4161537
+    }
+  },
+  {
+    "id": "node-1453876138",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.507609,
+      "longitude": 13.5129018
+    },
+    "address": "Massower Straße 5 10315 Berlin"
+  },
+  {
+    "id": "node-1779256998",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.467314,
+      "longitude": 13.4329026
+    },
+    "address": "Hermannstraße 158a 12051 Berlin"
+  },
+  {
+    "id": "node-1813690813",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5219191,
+      "longitude": 13.4150758
+    },
+    "address": "3 10178 Berlin"
+  },
+  {
+    "id": "node-1882698012",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5025782,
+      "longitude": 13.3413824
+    },
+    "address": "Tauentzienstraße 2 10789 Berlin"
+  },
+  {
+    "id": "node-1901739475",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.4362721,
+      "longitude": 13.3453235
+    }
+  },
+  {
+    "id": "node-1933863462",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.4274887,
+      "longitude": 13.3033288
+    }
+  },
+  {
+    "id": "node-2026247359",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5247408,
+      "longitude": 13.5575931
+    }
+  },
+  {
+    "id": "node-2126790379",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5310365,
+      "longitude": 13.3853912
+    },
+    "address": "Invalidenstraße 117 10115 Berlin"
+  },
+  {
+    "id": "node-2140006471",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5675126,
+      "longitude": 13.4118826
+    },
+    "address": "Garbátyplatz 2 13187 Berlin"
+  },
+  {
+    "id": "node-2147041012",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5496404,
+      "longitude": 13.3877814
+    },
+    "address": "Badstraße 4 13357 Berlin"
+  },
+  {
+    "id": "node-2293371035",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5265043,
+      "longitude": 13.3415913
+    },
+    "address": "Turmstraße 29 10551 Berlin"
+  },
+  {
+    "id": "node-2294037417",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.4652031,
+      "longitude": 13.4861185
+    },
+    "address": "Baumschulenstraße 86 12437 Berlin"
+  },
+  {
+    "id": "node-2323329029",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.6164186,
+      "longitude": 13.471885
+    },
+    "address": "Hubertusdamm 56 13125 Berlin"
+  },
+  {
+    "id": "node-2423076594",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5513369,
+      "longitude": 13.3839626
+    },
+    "address": "Badstraße 16 13357 Berlin"
+  },
+  {
+    "id": "node-2472769782",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5504889,
+      "longitude": 13.4341753
+    },
+    "address": "Goethestraße 3 10409 Berlin"
+  },
+  {
+    "id": "node-2484717319",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5159393,
+      "longitude": 13.4684513
+    },
+    "address": "Rigaer Straße 67 10247 Berlin"
+  },
+  {
+    "id": "node-2509339464",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5508588,
+      "longitude": 13.4135361
+    },
+    "address": "Schönhauser Allee 112 10439 Berlin"
+  },
+  {
+    "id": "node-2538630080",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5430485,
+      "longitude": 13.4415743
+    },
+    "address": "Greifswalder Straße 89 10409 Berlin"
+  },
+  {
+    "id": "node-2604657745",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.4388809,
+      "longitude": 13.2154261
+    },
+    "address": "Breisgauer Straße 5 14129 Berlin"
+  },
+  {
+    "id": "node-2642020745",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.4229746,
+      "longitude": 13.4749411
+    }
+  },
+  {
+    "id": "node-29927324",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5275057,
+      "longitude": 13.3294408
+    },
+    "address": "Turmstraße 59 10551 Berlin"
+  },
+  {
+    "id": "node-3031902933",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.4902689,
+      "longitude": 13.3893714
+    },
+    "address": "Bergmannstraße 102 10961 Berlin"
+  },
+  {
+    "id": "node-304367395",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5248352,
+      "longitude": 13.1420168
+    },
+    "address": "Heerstraße 560 13591 Berlin"
+  },
+  {
+    "id": "node-3244632334",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.4366948,
+      "longitude": 13.2617224
+    },
+    "address": "Berlin"
+  },
+  {
+    "id": "node-3262634263",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5428149,
+      "longitude": 13.2401013
+    }
+  },
+  {
+    "id": "node-3316871160",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.437657,
+      "longitude": 13.5476812
+    },
+    "address": "Dörpfeldstraße 33-35 12489 Berlin"
+  },
+  {
+    "id": "node-3335122693",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5458534,
+      "longitude": 13.3595696
+    },
+    "address": "Müllerstraße 153a-154 13353 Berlin"
+  },
+  {
+    "id": "node-3335129193",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5490781,
+      "longitude": 13.3549277
+    },
+    "address": "Müllerstraße 35 13353 Berlin"
+  },
+  {
+    "id": "node-3343687493",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5253161,
+      "longitude": 13.466153
+    },
+    "address": "Storkower Straße 207 10369 Berlin"
+  },
+  {
+    "id": "node-3387771582",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.498097,
+      "longitude": 13.5218122
+    }
+  },
+  {
+    "id": "node-3644436906",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.4576573,
+      "longitude": 13.578835
+    },
+    "address": "Bahnhofstraße 25 12555 Berlin"
+  },
+  {
+    "id": "node-3661953828",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5087327,
+      "longitude": 13.3056849
+    },
+    "address": "Wilmersdorfer Straße 54 10627 Berlin"
+  },
+  {
+    "id": "node-3772659947",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5643133,
+      "longitude": 13.5049157
+    },
+    "address": "Prerower Platz 1 13051 Berlin"
+  },
+  {
+    "id": "node-3781966619",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.4577502,
+      "longitude": 13.319886
+    },
+    "address": "Schloßstraße 33-36 12163 Berlin"
+  },
+  {
+    "id": "node-3798872207",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.4799169,
+      "longitude": 13.4361325
+    },
+    "address": "Karl-Marx-Straße 92-98 12043 Berlin"
+  },
+  {
+    "id": "node-382905021",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5213562,
+      "longitude": 13.4127003
+    }
+  },
+  {
+    "id": "node-3969486841",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.4871358,
+      "longitude": 13.4239482
+    },
+    "address": "Hermannplatz 1 Berlin"
+  },
+  {
+    "id": "node-3982921775",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5437524,
+      "longitude": 13.5434922
+    }
+  },
+  {
+    "id": "node-412408144",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.4856365,
+      "longitude": 13.3558089
+    },
+    "address": "Hauptstraße 141-144 10827 Berlin"
+  },
+  {
+    "id": "node-4158330741",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.57057,
+      "longitude": 13.3290754
+    }
+  },
+  {
+    "id": "node-4179406784",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5700043,
+      "longitude": 13.4033395
+    }
+  },
+  {
+    "id": "node-429739553",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.523755,
+      "longitude": 13.379599
+    },
+    "address": "Luisenstraße 48-52 10117 Berlin"
+  },
+  {
+    "id": "node-4517076854",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5367373,
+      "longitude": 13.2750352
+    }
+  },
+  {
+    "id": "node-4542091092",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5143551,
+      "longitude": 13.4743036
+    },
+    "address": "Frankfurter Allee 111 10247 Berlin"
+  },
+  {
+    "id": "node-4625240489",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.4935087,
+      "longitude": 13.3326605
+    },
+    "address": "Prager Platz 1-3 Berlin"
+  },
+  {
+    "id": "node-4770967055",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5337622,
+      "longitude": 13.1974508
+    }
+  },
+  {
+    "id": "node-4988508595",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.514786,
+      "longitude": 13.4660532
+    },
+    "address": "Frankfurter Allee 57 10247 Berlin"
+  },
+  {
+    "id": "node-5123980325",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5556526,
+      "longitude": 13.5590957
+    },
+    "address": "Mehrower Allee 20 12687 Berlin"
+  },
+  {
+    "id": "node-5255259069",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5289677,
+      "longitude": 13.4564947
+    },
+    "address": "Landsberger Allee 117 10407 Berlin"
+  },
+  {
+    "id": "node-5260240425",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5496981,
+      "longitude": 13.6010665
+    },
+    "address": "Landsberger Chaussee 17 16356 Ahrensfelde"
+  },
+  {
+    "id": "node-5277879721",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.4688026,
+      "longitude": 13.5128684
+    },
+    "address": "Rummelsburger Straße 16 12459 Berlin"
+  },
+  {
+    "id": "node-5493910328",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5100789,
+      "longitude": 13.3799881
+    },
+    "address": "Leipziger Platz 12 10117 Berlin"
+  },
+  {
+    "id": "node-5507701961",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.4820329,
+      "longitude": 13.4326627
+    },
+    "address": "Karl-Marx-Straße 66 12043 Berlin"
+  },
+  {
+    "id": "node-558514803",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5501943,
+      "longitude": 13.352948
+    },
+    "address": "Müllerstraße 40b 13353 Berlin"
+  },
+  {
+    "id": "node-564605044",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5021469,
+      "longitude": 13.4312004
+    },
+    "address": "Pücklerstraße 34 10997 Berlin"
+  },
+  {
+    "id": "node-5659225190",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.4563628,
+      "longitude": 13.3218913
+    },
+    "address": "Albrechtstraße 3 12165 Berlin"
+  },
+  {
+    "id": "node-5835803817",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5412541,
+      "longitude": 13.5646027
+    }
+  },
+  {
+    "id": "node-5932265262",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5627478,
+      "longitude": 13.328716
+    }
+  },
+  {
+    "id": "node-6001155326",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.6107505,
+      "longitude": 13.3182136
+    }
+  },
+  {
+    "id": "node-6032523118",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5062175,
+      "longitude": 13.4467077
+    }
+  },
+  {
+    "id": "node-6069128813",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5337675,
+      "longitude": 13.3793608
+    },
+    "address": "Chausseestraße 40 10115 Berlin"
+  },
+  {
+    "id": "node-6117179949",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.3907298,
+      "longitude": 13.1174217
+    },
+    "address": "Marlene-Dietrich-Allee 15 B 14482 Potsdam"
+  },
+  {
+    "id": "node-6150229726",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.4633971,
+      "longitude": 13.3239558
+    },
+    "address": "Schloßstraße 15 12163 Berlin"
+  },
+  {
+    "id": "node-6273394389",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5208441,
+      "longitude": 13.4138887
+    },
+    "address": "2 10178 Berlin"
+  },
+  {
+    "id": "node-634912182",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.4761202,
+      "longitude": 13.2898856
+    },
+    "address": "Berkaer Straße 2–3 14199 Berlin"
+  },
+  {
+    "id": "node-6627318530",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5096403,
+      "longitude": 13.3060056
+    },
+    "address": "Wilmersdorfer Straße 126 Berlin"
+  },
+  {
+    "id": "node-8367193173",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5325613,
+      "longitude": 13.365858
+    },
+    "address": "Heidestraße 40 10557 Berlin"
+  },
+  {
+    "id": "node-8983781968",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5902077,
+      "longitude": 13.2867248
+    },
+    "address": "Gorkistraße 11/21 13507 Berlin"
+  },
+  {
+    "id": "node-9167462921",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5008505,
+      "longitude": 13.3593422
+    },
+    "address": "Kurfürstenstraße 43 10785 Berlin"
+  },
+  {
+    "id": "node-9527684291",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5970416,
+      "longitude": 13.3540583
+    }
+  },
+  {
+    "id": "node-9620186719",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5071937,
+      "longitude": 13.3325113
+    },
+    "address": "Hardenbergplatz 11 10623 Berlin"
+  },
+  {
+    "id": "node-9711334386",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5068793,
+      "longitude": 13.3736359
+    }
+  },
+  {
+    "id": "node-978979049",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.4651553,
+      "longitude": 13.3274535
+    },
+    "address": "Walther-Schreiber-Platz 1 12161 Berlin"
+  },
+  {
+    "id": "way-100971876",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.548311,
+      "longitude": 13.1784028
+    },
+    "address": "Falkenseer Chaussee 241 13583 Berlin"
+  },
+  {
+    "id": "way-1410961504",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.526838999999995,
+      "longitude": 13.34367965
+    },
+    "address": "Berlin"
+  },
+  {
+    "id": "way-1555241303",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.5850508,
+      "longitude": 13.28556285
+    },
+    "address": "Am Borsigturm 2 13507 Berlin"
+  },
+  {
+    "id": "way-351530540",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.50645835,
+      "longitude": 13.61483905
+    },
+    "address": "An der Schule 68 12623"
+  },
+  {
+    "id": "way-381240851",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.47466205,
+      "longitude": 13.365854500000001
+    },
+    "address": "General-Pape-Straße 1 12101 Berlin"
+  },
+  {
+    "id": "way-42500533",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.52984885,
+      "longitude": 13.59492725
+    },
+    "address": "Neue Grottkauer Straße 23 12619 Berlin"
+  },
+  {
+    "id": "way-521930780",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.451464349999995,
+      "longitude": 13.5292058
+    },
+    "address": "Schnellerstraße 74 12439 Berlin"
+  },
+  {
+    "id": "way-720882117",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.6040607,
+      "longitude": 13.3669739
+    },
+    "address": "Quickborner Straße 72 13439 Berlin"
+  },
+  {
+    "id": "way-759607672",
+    "name": "dm",
+    "brand": "dm",
+    "category": "chemist",
+    "location": {
+      "latitude": 52.4258791,
+      "longitude": 13.39228565
+    },
+    "address": "Mariendorfer Damm 298 12107 Berlin"
+  }
+]
