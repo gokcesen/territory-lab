@@ -32,11 +32,7 @@ describe('rankBranchesByDistance', () => {
   it('sorts branches from nearest to farthest', () => {
     const result = rankBranchesByDistance(branches, origin)
 
-    expect(result.map((branch) => branch.id)).toEqual([
-      '2',
-      '3',
-      '1',
-    ])
+    expect(result.map((branch) => branch.id)).toEqual(['2', '3', '1'])
   })
 
   it('includes the calculated distance for each branch', () => {

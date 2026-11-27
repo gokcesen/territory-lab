@@ -28,17 +28,13 @@ export function MapWorkspace() {
       <div className="pointer-events-none absolute inset-x-0 top-0 z-10 grid grid-cols-3 gap-2 p-3 sm:gap-3 sm:p-4 lg:max-w-2xl">
         <Card className="min-w-0 p-3">
           <p className="text-xs text-muted">Branches</p>
-          <p className="mt-1 text-xl font-semibold text-primary">
-            {branches.length}
-          </p>
+          <p className="mt-1 text-xl font-semibold text-primary">{branches.length}</p>
         </Card>
 
         <Card className="min-w-0 p-3">
           <p className="text-xs text-muted">Nearest</p>
           <p className="mt-1 text-xl font-semibold text-primary">
-            {nearestBranch
-              ? `${nearestBranch.distanceKm.toFixed(2)} km`
-              : '—'}
+            {nearestBranch ? `${nearestBranch.distanceKm.toFixed(2)} km` : '—'}
           </p>
         </Card>
 

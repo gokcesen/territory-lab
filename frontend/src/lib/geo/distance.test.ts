@@ -24,10 +24,7 @@ describe('calculateDistance', () => {
   })
 
   it('returns the same distance regardless of direction', () => {
-    expect(calculateDistance(berlin, paris)).toBeCloseTo(
-      calculateDistance(paris, berlin),
-      10,
-    )
+    expect(calculateDistance(berlin, paris)).toBeCloseTo(calculateDistance(paris, berlin), 10)
   })
 
   it('calculates short distances accurately', () => {
@@ -36,19 +33,13 @@ describe('calculateDistance', () => {
       longitude: 13.405,
     }
 
-    expect(calculateDistance(berlin, destination)).toBeCloseTo(
-      0.1112,
-      4,
-    )
+    expect(calculateDistance(berlin, destination)).toBeCloseTo(0.1112, 4)
   })
 
   it('handles coordinates across the antimeridian', () => {
     const origin = { latitude: 0, longitude: 179 }
     const destination = { latitude: 0, longitude: -179 }
 
-    expect(calculateDistance(origin, destination)).toBeCloseTo(
-      222.39,
-      2,
-    )
+    expect(calculateDistance(origin, destination)).toBeCloseTo(222.39, 2)
   })
 })
