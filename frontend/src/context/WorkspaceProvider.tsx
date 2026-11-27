@@ -11,6 +11,7 @@ export function WorkspaceProvider({ children }: WorkspaceProviderProps) {
   const [selectedBrand, setBrand] = useState<string | null>(null)
   const [selectedBranchId, setSelectedBranchId] = useState<string | null>(null)
   const [userLocation, setUserLocation] = useState<Coordinates | null>(null)
+  const [isSelectingLocation, setIsSelectingLocation] = useState(false)
 
   const [layers, setLayers] = useState<MapLayers>({
     voronoi: true,
@@ -35,13 +36,23 @@ export function WorkspaceProvider({ children }: WorkspaceProviderProps) {
       selectedBrand,
       selectedBranchId,
       userLocation,
+      isSelectingLocation,
       layers,
       setSelectedBrand,
       setSelectedBranchId,
       setUserLocation,
+      setIsSelectingLocation,
       toggleLayer,
     }),
-    [selectedBrand, selectedBranchId, userLocation, layers, setSelectedBrand, toggleLayer],
+    [
+      selectedBrand,
+      selectedBranchId,
+      userLocation,
+      isSelectingLocation,
+      layers,
+      setSelectedBrand,
+      toggleLayer,
+    ],
   )
 
   return <WorkspaceContext.Provider value={value}>{children}</WorkspaceContext.Provider>

@@ -6,6 +6,7 @@ export interface WorkspaceContextValue extends WorkspaceState {
   setSelectedBrand: (brand: string | null) => void
   setSelectedBranchId: (branchId: string | null) => void
   setUserLocation: (location: Coordinates | null) => void
+  setIsSelectingLocation: (isSelecting: boolean) => void
   toggleLayer: (layer: keyof MapLayers) => void
 }
 

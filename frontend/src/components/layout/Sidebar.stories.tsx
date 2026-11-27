@@ -70,3 +70,35 @@ export const LayerSelection: Story = {
     await expect(coverage).toBeChecked()
   },
 }
+
+export const LocationSelection: Story = {
+  play: async ({ canvas, userEvent }) => {
+    const locationButton = canvas.getByRole('button', {
+      name: 'Use my location',
+    })
+
+    const selectButton = canvas.getByRole('button', {
+      name: 'Select on map',
+    })
+
+    await expect(locationButton).toBeEnabled()
+    await expect(selectButton).toBeEnabled()
+
+    await userEvent.click(selectButton)
+
+    const cancelButton = canvas.getByRole('button', {
+      name: 'Cancel selection',
+    })
+
+    await expect(cancelButton).toBeVisible()
+    await expect(locationButton).toBeDisabled()
+
+    await userEvent.click(cancelButton)
+
+    await expect(canvas.getByRole('button', { name: 'Select on map' })).toBeVisible()
+
+    await expect(locationButton).toBeEnabled()
+
+    await expect(canvas.queryByRole('button', { name: 'Cancel selection' })).not.toBeInTheDocument()
+  },
+}

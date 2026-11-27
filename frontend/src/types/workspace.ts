@@ -10,5 +10,6 @@ export interface WorkspaceState {
   selectedBrand: string | null
   selectedBranchId: string | null
   userLocation: Coordinates | null
+  isSelectingLocation: boolean
   layers: MapLayers
 }

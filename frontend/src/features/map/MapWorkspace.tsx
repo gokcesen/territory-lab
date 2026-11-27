@@ -5,6 +5,8 @@ import { BaseMap } from './BaseMap'
 import { BranchMarkers } from './BranchMarkers'
 import { MapFocus } from './MapFocus'
 import { UserLocationMarker } from './UserLocationMarker'
+import { MapLocationSelector } from './MapLocationSelector'
+import { LocationSelectionOverlay } from './LocationSelectionOverlay'
 
 export function MapWorkspace() {
   const { selectedBrand } = useWorkspace()
@@ -16,7 +18,10 @@ export function MapWorkspace() {
         <BranchMarkers branches={branches} />
         <UserLocationMarker />
         <MapFocus branches={branches} />
+        <MapLocationSelector />
       </BaseMap>
+
+      <LocationSelectionOverlay />
 
       <div className="pointer-events-none absolute inset-x-0 top-0 z-10 grid grid-cols-3 gap-2 p-3 sm:gap-3 sm:p-4 lg:max-w-2xl">
         <Card className="min-w-0 p-3">
