@@ -29,9 +29,7 @@ describe('calculatePolygonArea', () => {
   })
 
   it('handles closed polygons', () => {
-    expect(
-      calculatePolygonArea([...square, square[0]]),
-    ).toBeCloseTo(1)
+    expect(calculatePolygonArea([...square, square[0]])).toBeCloseTo(1)
   })
 
   it('returns zero for an empty polygon', () => {
@@ -48,10 +46,7 @@ describe('calculatePolygonArea', () => {
   })
 
   it('handles large projected coordinate values', () => {
-    const polygon: ProjectedCoordinates[] = square.map(([x, y]) => [
-      x + 390_000,
-      y + 5_820_000,
-    ])
+    const polygon: ProjectedCoordinates[] = square.map(([x, y]) => [x + 390_000, y + 5_820_000])
 
     expect(calculatePolygonArea(polygon)).toBeCloseTo(1)
   })

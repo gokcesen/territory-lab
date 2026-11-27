@@ -1,8 +1,6 @@
 import type { ProjectedCoordinates } from './projection'
 
-export function calculatePolygonArea(
-  polygon: ProjectedCoordinates[],
-): number {
+export function calculatePolygonArea(polygon: ProjectedCoordinates[]): number {
   if (polygon.length < 3) {
     return 0
   }
@@ -15,9 +13,7 @@ export function calculatePolygonArea(
     const [x1, y1] = polygon[i]
     const [x2, y2] = polygon[(i + 1) % polygon.length]
 
-    area +=
-      (x1 - originX) * (y2 - originY) -
-      (x2 - originX) * (y1 - originY)
+    area += (x1 - originX) * (y2 - originY) - (x2 - originX) * (y1 - originY)
   }
 
   return Math.abs(area) / 2 / 1_000_000

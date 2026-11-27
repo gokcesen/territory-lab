@@ -1,8 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import {
-  projectCoordinates,
-  unprojectCoordinates,
-} from './projection'
+import { projectCoordinates, unprojectCoordinates } from './projection'
 
 const berlin = {
   latitude: 52.52,
